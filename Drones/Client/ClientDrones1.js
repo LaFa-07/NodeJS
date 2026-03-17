@@ -333,5 +333,3 @@ async function print() {
 print()
 
 completeReport();
-
-
